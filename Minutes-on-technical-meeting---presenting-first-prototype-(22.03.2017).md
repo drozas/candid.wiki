@@ -1,4 +1,4 @@
-Hosting will be in Pantheon: it is just slightly more expensive and it facilitates the development flow. David will work on it, and we will just need to pay once we want to launch the actual project (setting the real domain).
+* Hosting will be in Pantheon: it is just slightly more expensive and it facilitates the development flow. David will work on it, and we will just need to pay once we want to launch the actual project (setting the real domain).
 *  Kristrún will send 6 infra-concepts with real data to test.
 * Stage 1 (deadline 15th April) will continue:
     * Finishing the API  - key to connect the visualisation
