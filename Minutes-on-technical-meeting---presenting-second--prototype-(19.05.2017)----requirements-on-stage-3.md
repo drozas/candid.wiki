@@ -10,3 +10,14 @@
         * Improvements in the node style
         * Create it as a distribution? Major changes, perhaps 2 sites then
         * Improving the visualisation: thematic areas and/or semantic relationships (to be explored and estimate work hours). E.g. groups.
+
+
+We agreed to have 2 stages more
+* Stage 3 will be minimal changes to allow a first version of semantic releationships as fields. There will be a field for each term now in the TA
+* Also stage 3 theming for the concept page, including files.
+* To be delivered one week before the Bergen meeting (around the 13th of June)
+* Submit budget, around 10h
+
+* Stage 4 (see pics to add) in which we will need a CT for each of the relationships, allowing to store descriptions, weight, etc. This will be a major revision in which will need to have a reqs gathering after the bergen meeting. Nodes will have a different size depending on the 
+
+* Budget will be estimated after that. Timing also, but probably starting after end of July (delivering PhD)
