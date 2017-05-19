@@ -25,7 +25,7 @@
          * This stage includes also the development of a template for current concepts, including files. The summary for the visualisation will remain as a hidden one for the users in the full node view.
          * A new budget will be submitted for this, but it is tentatively estimated in 10-12 hours
      * Stage 4 (deadline TBD):
-         * In order to represent the richness of the semantic relationships, a possible way to tackle this would be the creation of different content types for each of the types of content relationships (see pictures for brainstorming)
+         * In order to represent the richness of the semantic relationships, a possible way to tackle this would be the creation of different content types for each of the types of content relationships (see below pictures from brainstorming)
          * This will enable the possibility to enrich the visualisation. For example, storing weight for each of the instances of the relationships, specific information in the body, or applying changes in the visualisation according to them (e.g. size of the nodes according to the sum of the weights for each of the relationships).
         * This will be a major iteration requiring a specific requirements gathering session. The session will be carried out after the CANDID team meeting in Bergen.
         * The budget will be re-estimated after that, as well as the deadline (the development of this major iteration will start probably after the submission of my PhD - end of July)
