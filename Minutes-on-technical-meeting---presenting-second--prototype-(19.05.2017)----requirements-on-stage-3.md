@@ -1,3 +1,5 @@
+## Agenda
+
 * Overview: review goals of stage 2 "First version of the visualisation, displaying the basic relationship between infraconcepts and basic information in a table about them. It will be linked to the "full view"
     *  Kristrún sent 6 infra-concepts with real data to test. Viz adjusted to current values
     *  Created an extra field for summary in view - limited chars
@@ -10,6 +12,11 @@
         * Improvements in the node style
         * Create it as a distribution? Major changes, perhaps 2 sites then
         * Improving the visualisation: thematic areas and/or semantic relationships (to be explored and estimate work hours). E.g. groups.
+
+
+***
+
+## Minutes
 
 
 We agreed to have 2 stages more
