@@ -30,9 +30,17 @@
         * This will be a major iteration requiring a specific requirements gathering session. The session will be carried out after the CANDID team meeting in Bergen.
         * The budget will be re-estimated after that, as well as the deadline (the development of this major iteration will start probably after the submission of my PhD - end of July)
 
+## Annexes:
+
+### Brainstorming stage 04 (A)
+
 ![](https://cloud.githubusercontent.com/assets/1962473/26264262/11e0f9c4-3cd4-11e7-97fe-ffb17c6724a4.jpg)
 
+### Brainstorming stage 04 (B)
+
 ![](https://cloud.githubusercontent.com/assets/1962473/26264263/14e1218a-3cd4-11e7-8253-616584ea843d.jpg)
+
+### List of discursive relationships
 
 ![](https://cloud.githubusercontent.com/assets/1962473/26301469/9d721b8a-3ee1-11e7-9f43-a50986cd7d05.png)
 
