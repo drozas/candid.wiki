@@ -9,3 +9,9 @@
   * 3) Adding a temporal dimension.
     * Kristrún mentions a possible new functionality that emerged from the discussion in Bergen: represent the changes negotiated in the different concepts along time. For example, certain pieces of the description of the object were discussed during specific stages of the project. 
     * David explains this will have also massive implications for the architecture and suggest to do a brainstorming during the next F2F meeting. David also suggests this should be considered as part of a new iteration (following an agile approach) after developing the changes related to the new functionalities (1 and 2).
+* Regarding payments and budgeting:
+  * David informs he has not received the payment for the second stage yet. Kristrún will contact the finance department.
+  * David asks whether we can consider stage 3 finished to send the invoice. Kristrún agrees. David will send the invoice (10hours) over the next days.
+* Next meeting
+  * David and Kristrún agree to have a F2F meeting in Guildford sometime between the 12-14th of July in Guildford. David is pending on Nigel's confirmation of the PhD supervision meeting during those days, so he will contact Kristrún to find an exact time and day after that.
+
