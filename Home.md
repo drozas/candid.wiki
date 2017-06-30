@@ -1,11 +1,11 @@
 ### Prototypes meetings:
 
 
-* [30/06/2017](https://github.com/drozas/candid/wiki/Minutes-on-feedback-from-Bergen's-meeting)
+* [30/06/2017 - stage 3](https://github.com/drozas/candid/wiki/Minutes-on-feedback-from-Bergen's-meeting)
 
-* [18/05/2017](https://github.com/drozas/candid/wiki/Minutes-on-technical-meeting---presenting-second--prototype-(19.05.2017)----requirements-on-stage-3)
+* [18/05/2017 - stage 2](https://github.com/drozas/candid/wiki/Minutes-on-technical-meeting---presenting-second--prototype-(19.05.2017)----requirements-on-stage-3)
 
-* [22/03/2017](https://github.com/drozas/candid/wiki/Minutes-on-technical-meeting---presenting-first-prototype-%2822.03.2017%29)
+* [22/03/2017 - stage 1](https://github.com/drozas/candid/wiki/Minutes-on-technical-meeting---presenting-first-prototype-%2822.03.2017%29)
 
 
 ### Kick-off meetings:
