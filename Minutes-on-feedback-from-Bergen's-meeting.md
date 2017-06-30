@@ -1,1 +1,5 @@
-a
+* Kristrún explains she loaded more data into the epinet site and will continue to add some examples to facilitate the discussion during the requirements gathering
+* There are three main areas to be discussed during the next F2F meeting in Guildford:
+  * Semantic relationships. Gather requirements with regards to the changes in the architecture. The direction seems to be towards relationships being conceptualised as content types (one content type per type of relationship), creating instances of them (objects) for each of the relationship between the concepts. This will allow to store extra information (e.g. weight, description, etc.) for each of this instances. 
+    * David explains this will comprise relevant changes in the architecture, and it will affect the way data is currently stored (not in fields, but in nodes) and the way the interface will work for the content creation (e.g. create nodes for each of these instances of relationships
+    * Kristrún also explains there will be necessary a type of relationship without qualifier (specific type). @TO-DO: discuss more this during the F2F meeting to see how to integrate it with the new architecture in the best way.
