@@ -16,13 +16,7 @@
     * David suggests this might be better represented as part of a different visualisation. In any case, David advices different revisions should be kept, as it is right now, so then we could visually track the differences between these different revisions (diff-like). Certain revisions could be tagged with the period of the negotiation of the specific concept.
     * Another approach, after brainstorming about the architectural model A, would consist of including this as a filter. This would also require to include a "Type of phase" as part of the different instances of discursive relationships created by the researchers. For example, we could create an instance of a mediation relationship with a specific description, selecting a phase. Then, a different one, with the new description and a different stage. The visualisation then could include more filters regarding these: "visualise only those concepts and their semantic relationship which occurred during phase X". 
     * David suggests we should do this in a different iteration (after 04 and 05 are done), since we may come up with better ideas after seen the tool then.
-
-
- explains this will have also massive implications for the architecture and suggest to do a brainstorming during the next F2F meeting. David also suggests this should be considered as part of a new iteration (following an agile approach) after developing the changes related to the new functionalities (1# and 2#).
-* Regarding payments and budgeting:
-  * David informs he has not received the payment for the second stage yet. Kristrún will contact the finance department.
-  * David asks whether we can consider stage 3 finished to send the invoice. Kristrún agrees. David will send the invoice (10 hours) over the next days.
-* Next meeting
+* Timing
   * David and Kristrún agree that David will start the development of the next stage after submitting his PhD (est. middle of September).
 
 
