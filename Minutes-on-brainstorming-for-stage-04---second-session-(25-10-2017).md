@@ -1,4 +1,10 @@
-## Minutes on brainstorming for stage04 (11/07/2017): Kristrún and David in Guildford, Maria and Tim over Skype
+## Minutes on brainstorming for stage 04 - second session (25/10/2017): Kristrún and David over skype
+
+* Initial discussion
+  * Possible publication of a technical paper on the basis of this tool. This is still on discussing more in-depth, but some ideas to keep in mind:
+     * Role of FLOSS and open research to create tools that enable to "create bridges" between researchers from very different epistemological perspectives
+     * Not only specific, but general principles and features which could be useful for similar processes (beyond deconstruction of "innovation")
+* Kristrún explains the final meeting of Candid will be sometime in the 22-26 of January in Amsterdam. David very happy to attend unless new job does not allow him
 
 * Kristrún provides an overview of the current status of the platform and the main areas to work on after the discussions in Bergen.
 * Three main areas were identified:
