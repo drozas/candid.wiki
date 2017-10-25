@@ -4,7 +4,7 @@
   * Possible publication of a technical paper on the basis of this tool. This is still on discussing more in-depth, but some ideas to keep in mind:
      * Role of FLOSS and open research to create tools that enable to "create bridges" between researchers from very different epistemological perspectives
      * Not only specific, but general principles and features which could be useful for similar processes (beyond deconstruction of "innovation")
-* Kristrún explains the final meeting of Candid will be sometime in the 22-26 of January in Amsterdam. David very happy to attend unless new job does not allow him
+  * Kristrún explains the final meeting of Candid will be sometime in the 22-26 of January in Amsterdam. David very happy to attend unless new job does not allow him
 
 * Kristrún provides an overview of the current status of the platform and the main areas to work on after the discussions in Bergen.
 * Three main areas were identified:
@@ -26,4 +26,4 @@
   * David and Kristrún agree that David will start the development of the next stage after submitting his PhD (est. middle of September).
 
 
-![](https://user-images.githubusercontent.com/1962473/28124580-f8dd4b18-671b-11e7-8a6d-4b0b1074cc43.jpg)
+![](https://user-images.githubusercontent.com/1962473/32000454-0ed6674c-b997-11e7-92b5-b1c2690579ae.png)
