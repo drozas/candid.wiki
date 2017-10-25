@@ -1,6 +1,8 @@
 ### Prototypes meetings:
 
 
+* [25/10/2017 - stage 4 - second session](https://github.com/drozas/candid/wiki/Minutes-on-brainstorming-for-stage-04.-Second-session-%2825.10.2017%29)
+
 * [12/07/2017 - stage 4](https://github.com/drozas/candid/wiki/Minutes-on-brainstorming-for-stage-04)
 
 * [30/06/2017 - stage 3](https://github.com/drozas/candid/wiki/Minutes-on-feedback-from-Bergen's-meeting)
