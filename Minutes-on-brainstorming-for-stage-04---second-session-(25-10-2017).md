@@ -6,6 +6,15 @@
      * Not only specific, but general principles and features which could be useful for similar processes (beyond deconstruction of "innovation")
   * Kristrún explains the final meeting of Candid will be sometime in the 22-26 of January in Amsterdam. David very happy to attend unless new job does not allow him
 
+* Changes towards the final version of the tool
+  * Brainstorming (https://awwapp.com/b/uavfh9ixj/) to refresh previous architecture and new changes:
+![](https://user-images.githubusercontent.com/1962473/32000454-0ed6674c-b997-11e7-92b5-b1c2690579ae.png)
+
+  * In sum, two main stages left:
+    * One consisting on the new architecture and visualisation, having relationships as content types (stage 04)
+    * One extending the visualisation with filtering tools (stage 05)
+
+
 * Kristrún provides an overview of the current status of the platform and the main areas to work on after the discussions in Bergen.
 * Three main areas were identified:
   * 1#. Discursive relationships. Two different models for the architecture are discussed. We concluded model A (see picture attached below) is more powerful, since it allows to store different properties for the instances of the different relationships. This will comprise a new stage (04) consisting on:
@@ -26,4 +35,4 @@
   * David and Kristrún agree that David will start the development of the next stage after submitting his PhD (est. middle of September).
 
 
-![](https://user-images.githubusercontent.com/1962473/32000454-0ed6674c-b997-11e7-92b5-b1c2690579ae.png)
+
