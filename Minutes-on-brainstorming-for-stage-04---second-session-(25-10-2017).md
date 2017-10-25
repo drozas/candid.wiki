@@ -21,11 +21,13 @@
      * Relationships will disappear from here, including subsequent changes in the API
      * Thematic Areas (for epinet) will be terms, which are also dynamic. Current terms are: ontological status (of smart);  interdisciplinarity;  inclusion/exclusion (political economy). This will be a taxonomy to be employed in the future filtering. They will not require extra fields (no need to conceptualise them as CTs).
      * The rest of the fields (documents, text, etc.) remain as they are
-  * A new content type "Discursive relationship" will be created. This will include the following fields:
+  * A new content type "Discursive elements" will be created. This will include the following fields:
      * References 0..N to excerpts
      * Text/body
      * Thematic area. This is a different taxonomy for a thematic area related specifically to the discursive relationships. As in the case of the thematic areas for excerpts, they are also dynamics. Current terms which can currently be included are: claim-making, accountability, positioning. This will be another taxonomy to be employed in the future filtering. They will not require extra fields (no need to conceptualise them as CTs).
  
+* These changes in the architecture require a complete change in the API. New views will be generated for the excerpts (previous one incorporate relationships and they are not really re-usable) and discursive elements. Additionally, expose also in the API the different thematic areas.
+* Create a new visualisation making use of the new API. The version for stage 04 should include the new version of the excerpts, and the discursive elements, presenting the relationships stored in them. Information about them will be visible under a JS event. In sum, all elements except the filtering (left for stage 05)
 
 
 
