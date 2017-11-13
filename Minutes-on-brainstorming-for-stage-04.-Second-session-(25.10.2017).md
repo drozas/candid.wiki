@@ -22,7 +22,7 @@
      * Thematic Areas (for epinet) will be terms, which are also dynamically created by researchers. Current terms are: ontological status (of smart);  interdisciplinarity;  inclusion/exclusion (political economy). This will be a taxonomy to be employed in the future filtering. They will not require extra fields (no need to conceptualise them as CTs).
      * The rest of the fields (documents, text, etc.) remain as they are
      * Rebuild template
-  * A new content type "Discursive elements" will be created. This will include the following fields:
+  * A new content type "Discursive relationships" will be created. This will include the following fields:
      * References 0..N to excerpts
      * Text/body
      * Thematic area. This is a different taxonomy for a thematic area related specifically to the discursive relationships. As in the case of the thematic areas for excerpts, they are also dynamically created by researchers. Current terms which can currently be included are: claim-making, accountability, positioning. This will be another taxonomy to be employed in the future filtering. They will not require extra fields (no need to conceptualise them as CTs).
