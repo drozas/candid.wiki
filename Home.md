@@ -1,5 +1,5 @@
 ### Prototypes meetings:
-
+* [17/11/2017 - stage 4 - review](https://github.com/drozas/candid/wiki/Minutes-on-reviewing-stage-04.-Ideas-for-stage-05-%2825.10.2017%29)
 
 * [25/10/2017 - stage 4 - second session](https://github.com/drozas/candid/wiki/Minutes-on-brainstorming-for-stage-04.-Second-session-%2825.10.2017%29)
 
