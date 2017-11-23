@@ -1,15 +1,9 @@
 David's notes beforehand:
 
-  *  Domain and hosting (before closing budget)
   * Requirements for final stage (05)
-  * Time allocation. Deadline
+     * Filters for discursive relationships and excerpts
+     * Effects? (e.g. play with opacity, size, etc.)
+     * UI: Buttons, tooltip like?
+  *  Domain and hosting (before closing budget). Final deployment
+  * Time allocation (after viva). Deadline
   * Amsterdam. Presentation?
-
-Notes:
-
- * Two minor changes after the review:
-    * Adding a new text field for the description of the discursive relationships
-    * Adding the cursor on mouse over the circles
- * Next meeting to collect requirements on filtering 23.11.17 at 4pm UK time
- * Hosting and domain will be purchased soon
- * Candid version will be deployed on the basis of current epinet one (temporary domain will change)
