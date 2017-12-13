@@ -4,3 +4,7 @@ Proposal:
  * Simplifies the script and make it more elegant and re-usable. Totally dynamic: new buttons when adding new terms. 
  * It hides all of the concepts/discursive strategies which possess that thematic area
  * See http://dev-epinet.pantheonsite.io/ for prototype (still static!)
+
+Other issues:
+ * Domains - show example, steps?
+ * Bureaucracy: payment for stage 04 and ack of invoice for stage 05
