@@ -1,5 +1,8 @@
 ### Prototypes meetings:
 
+* [13/12/2017 - stage 5: xtra call](
+https://github.com/drozas/candid/wiki/Extra-call-to-clarify-filtering-requirements-for-stage-05-%2823.11.2017%29)
+
 * [23/11/2017 - stage 5](https://github.com/drozas/candid/wiki/Minutes-on-requirements-gathering-for-stage-05-%2823.11.2017%29)
 
 
